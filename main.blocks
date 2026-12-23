@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="!#Kcownf*zfbNaV[fQk~">スプライト</variable></variables><block type="pxt-on-start" id="uwpmY}@aiwI_C7Q6C_Bs" x="0" y="0"><statement name="HANDLER"><block type="device_print_message" id="@9WKIqrSrZrUL$Rh@Lp!"><value name="text"><shadow type="text" id="jG[DszPC%ZGgmb)iWRiQ"><field name="TEXT">IkemennTaisuke</field></shadow></value><next><block type="basic_show_icon" id="r],4u`y$_659H|^_Qh|Y"><field name="i">IconNames.Happy</field><next><block type="device_clear_display" id="hW4H!4dd!^B,t|Q[=F78"><next><block type="device_pause" id="NYf]c%s`PNO@|9*2NQf1"><value name="pause"><shadow type="timePicker" id="QuN|N-#o.u(]-g^K?b`C"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="_z*a]Q2!f:Dy/b%oCKW%"><field name="LEDS">`
+        . # . . . 
+        . # . . . 
+        . # . . . 
+        . # . . . 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="esJ2wT0qzg|1chee}syC"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # . # . 
+        . # . # . 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="T35*)+q%/^ye6KVst|t-"><field name="LEDS">`
+        # . . . # 
+        # . . . # 
+        # # . # # 
+        . # . # . 
+        . . # . .
+        `</field><next><block type="device_show_leds" id="=rS3TM`/14qR`(`][PgH"><field name="LEDS">`
+        . # # # . 
+        . # . . . 
+        . # # # . 
+        . # . . . 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="{h*90;5|Ah:uP[t|M=Ec"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # . # . 
+        . . # . .
+        `</field><next><block type="device_pause" id="Ya4GFm5V_3_d)vS5PYn`"><value name="pause"><shadow type="timePicker" id="hQj`36SM$IUGpL*dhY9A"><field name="ms">2000</field></shadow></value><next><block type="device_print_message" id="i0cM9nV%)j(Gjrn+EPgN"><value name="text"><shadow type="text" id="orn;miMJD.2Xm6)Z0v~B"><field name="TEXT">Mikann</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="}@F)L@,`N16~#9tWXoH~" x="291" y="-11"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="controls_if" id="X.qe.;MpF]i2Xj/-Q35N"><value name="IF0"><shadow type="logic_boolean" id="tnM1eO#/ah32RP7RqftG"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="OQS7#EA~`F0423%`Vna+"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="B17cxr%a(pn*,+9xq6TO"><field name="NUM">0</field></shadow></value><value name="B"><shadow type="math_number" id="!8{VUV@UZPkIj*7DkZJW"><field name="NUM">0</field></shadow></value></block></value></block></statement></block><block type="device_build_image" id="7#Ym@XihN}zoWH,KD{n1" disabled-reasons="pxt_automatic_disabled" x="373" y="367"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block></xml>
